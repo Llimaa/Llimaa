@@ -2,7 +2,6 @@
 
 
 * I've been a software developer for over eight years.
-* I´m 27. 
 * I´m Bachelor in Information Systems.
 * Technical Writer and Speaker
 * [Curso Minimal API](https://marcoslimadev.com.br/minimal-api)
